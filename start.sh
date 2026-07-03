@@ -85,7 +85,7 @@ if [ -d "$ROBOBUILDER_DIR" ]; then
     || echo "  WARNING: robobuilder update skipped. Continuing."
 else
   echo "  Installing robobuilder..."
-  git clone https://github.com/Robo-Co-op/robobuilder.git "$ROBOBUILDER_DIR" 2>/dev/null \
+  git clone https://github.com/Robo-Co-op/robobuilder-standard.git "$ROBOBUILDER_DIR" 2>/dev/null \
     && git -C "$ROBOBUILDER_DIR" checkout "$ROBOBUILDER_REF" 2>/dev/null \
     || echo "  WARNING: robobuilder install failed. Continuing."
 fi

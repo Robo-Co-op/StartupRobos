@@ -11,7 +11,7 @@ StartupRobos is the core tool of **Co-op Lab** — a learning program where refu
 
 **Two-wheel OSS model:**
 - **StartupRobos** (this repo): AI-CXO team runs businesses autonomously
-- **RoboBuilder** (github.com/Robo-Co-op/robobuilder): Claude Code protocol that makes CC 5x faster; 12-week curriculum for refugees to become independent developers
+- **RoboBuilder** (github.com/Robo-Co-op/robobuilder-standard): Claude Code protocol that makes CC 5x faster; 12-week curriculum for refugees to become independent developers
 - Refugees run StartupRobos from day 1, learn RoboBuilder in parallel → graduate as self-sufficient developers
 
 **Foundation model:**
