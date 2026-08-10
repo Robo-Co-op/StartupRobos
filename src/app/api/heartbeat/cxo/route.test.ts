@@ -14,9 +14,9 @@ vi.mock('@/lib/supabase/server', () => ({
       select: vi.fn(() => ({
         eq: vi.fn().mockResolvedValue({
           data: [
-            { id: 's1', name: 'AI Tool Lab', business_type: 'affiliate_seo' },
-            { id: 's2', name: 'Prompt Pack', business_type: 'digital_product' },
-            { id: 's3', name: 'Puzzle Games', business_type: 'game_ads' },
+            { id: 's1', name: 'Patent Mining Spain', business_type: 'physical_product' },
+            { id: 's2', name: 'DigitalSouq', business_type: 'digital_product' },
+            { id: 's3', name: 'AI Sales Buddy', business_type: 'saas' },
           ],
           error: null,
         }),
