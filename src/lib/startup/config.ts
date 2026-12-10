@@ -27,7 +27,7 @@ export const SITE_URLS: Record<string, string> = {
   'AI Tool Lab': 'https://robo-co-op.github.io/ai-tool-lab/',
   'Prompt Pack': 'https://robo-co-op.github.io/prompt-pack/',
   'Puzzle Games': 'https://robo-co-op.github.io/puzzle-games/',
-  // Suzan — Spain / MENA
+  // Example operator — Spain / MENA
   'Patent Mining Spain': 'https://www.amazon.es/s?me=PENDING_SELLER_ID',
   'DigitalSouq': 'https://roboco-op.gumroad.com',
   'AI Sales Buddy': 'https://pronto-ai-sales-buddy.lovable.app/',

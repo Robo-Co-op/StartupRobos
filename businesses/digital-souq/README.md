@@ -45,7 +45,7 @@ See Mission Control → Projects → DigitalSouq for live view.
 
 - [x] Directory created under `businesses/digital-souq/`
 - [x] README filled in
-- [x] Supabase row seeded via `supabase/seed-suzan.sql`
+- [x] Supabase row seeded via `supabase/seed-example.sql`
 - [ ] Gumroad account created + first product published
 - [ ] First product page live
 - [ ] Confirmed in Mission Control → Projects

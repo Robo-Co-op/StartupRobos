@@ -118,7 +118,7 @@ def step1_api_scrape(limit: int | None, dry_run: bool) -> tuple[list[dict], str]
     session = requests.Session()
     session.headers.update({
         "Content-Type": "application/json",
-        "User-Agent": "PatentMiningSpain/1.0 (suzan.attallah@roboco-op.org)",
+        "User-Agent": "PatentMiningSpain/1.0",
     })
 
     all_patents: list[dict] = []

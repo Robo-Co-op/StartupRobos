@@ -1,5 +1,5 @@
 -- =============================================================
--- Suzan (suzan.attallah@roboco-op.org) — Seed Data
+-- Example operator — Seed Data (template)
 -- Run this in your Supabase SQL Editor AFTER creating your account.
 -- Replace <<YOUR_USER_ID>> with your actual Supabase auth.users UUID.
 -- =============================================================
@@ -8,11 +8,11 @@
 insert into profiles (id, full_name, country_of_origin, current_country, languages, monthly_budget_usd, onboarding_complete)
 values (
   '<<YOUR_USER_ID>>',
-  'Suzan Attallah',
-  'Egypt',
-  'Egypt',
-  ARRAY['Arabic', 'English'],
-  500,
+  '<<YOUR_NAME>>',
+  '<<COUNTRY_OF_ORIGIN>>',
+  '<<CURRENT_COUNTRY>>',
+  ARRAY['English'],
+  <<MONTHLY_BUDGET_USD>>,
   true
 )
 on conflict (id) do update
@@ -22,7 +22,7 @@ on conflict (id) do update
 
 -- ② Token Budget
 insert into token_budgets (user_id, total_usd, spent_usd)
-values ('<<YOUR_USER_ID>>', 500.00, 0)
+values ('<<YOUR_USER_ID>>', <<MONTHLY_BUDGET_USD>>, 0)
 on conflict (user_id) do nothing;
 
 -- ③ Startups
