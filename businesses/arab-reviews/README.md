@@ -44,7 +44,7 @@ See Mission Control → Projects → ArabReviews for live view.
 
 - [x] Directory created under `businesses/arab-reviews/`
 - [x] README filled in
-- [x] Supabase row seeded via `supabase/seed-suzan.sql`
+- [x] Supabase row seeded via `supabase/seed-example.sql`
 - [ ] Amazon Associates accounts approved
 - [ ] First 5 articles published
 - [ ] Confirmed in Mission Control → Projects

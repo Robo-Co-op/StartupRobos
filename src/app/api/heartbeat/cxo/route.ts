@@ -8,7 +8,7 @@ import type { TaskType } from '@/lib/agent/responseSchemas'
 export const maxDuration = 300
 
 // Business-specific CXO tasks (CMO + CTO)
-// Operator: Suzan Attallah — physical_product / digital_product / saas
+// Example operator — physical_product / digital_product / saas
 const BUSINESS_TASKS: Record<string, { role: string; prompt: string; task_type: TaskType }> = {
   physical_product: {
     role: 'CTO',
@@ -47,7 +47,7 @@ const CROSS_CXO_TASKS: Array<{ role: string; task_type: TaskType; prompt: string
   {
     role: 'COO',
     task_type: 'ops_review',
-    prompt: `You are the COO (Chief Operating Officer) of Launchpad — operator: Suzan Attallah, Egypt. Review the operations of these 3 businesses:
+    prompt: `You are the COO (Chief Operating Officer) of Launchpad. Review the operations of these 3 businesses:
 - Patent Mining Spain (Python pipeline → USPTO → Amazon.es FBA, physical_product) — Phase 1: pipeline setup
 - DigitalSouq (Gumroad store, digital_product) — Arabic templates and AI prompt packs
 - AI Sales Buddy / Pronto (Lovable.dev SaaS, saas) — https://pronto-ai-sales-buddy.lovable.app/
@@ -60,7 +60,7 @@ Report on:
   {
     role: 'CFO',
     task_type: 'budget_review',
-    prompt: `You are the CFO (Chief Financial Officer) of Launchpad — operator: Suzan Attallah, monthly budget $500. Review the monetization status of these 3 businesses:
+    prompt: `You are the CFO (Chief Financial Officer) of Launchpad. Review the monetization status of these 3 businesses:
 - Patent Mining Spain: Amazon.es FBA (pending seller account — €39/month one-way door), unit economics: €14.99 sale / €7.19 net profit (48%)
 - DigitalSouq: Gumroad (products $7-$12, bundle $19 — all pending launch)
 - AI Sales Buddy: Stripe subscriptions ($29/$79/$199/month — pending implementation)

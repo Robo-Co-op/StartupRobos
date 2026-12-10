@@ -48,7 +48,7 @@ See Mission Control → Projects → AI Sales Buddy for live view.
 
 - [x] Directory created under `businesses/ai-sales-buddy/`
 - [x] README filled in
-- [x] Supabase row seeded via `supabase/seed-suzan.sql`
+- [x] Supabase row seeded via `supabase/seed-example.sql`
 - [ ] Stripe pricing page live
 - [ ] Arabic UI toggle added to widget
 - [ ] First paying customer

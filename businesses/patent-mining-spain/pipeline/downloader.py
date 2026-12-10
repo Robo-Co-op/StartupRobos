@@ -495,7 +495,7 @@ def main():
 
     session = requests.Session()
     session.headers.update({
-        "User-Agent": "PatentMiningSpain/1.0 (suzan.attallah@roboco-op.org)",
+        "User-Agent": "PatentMiningSpain/1.0",
         "Accept-Encoding": "gzip, deflate",
     })
 

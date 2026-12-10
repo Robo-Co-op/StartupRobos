@@ -84,7 +84,7 @@ Alibaba sourcing → FBA listing → PPC launch
 
 - [x] Directory created under `businesses/patent-mining-spain/`
 - [x] Python pipeline scripts written (scraper + scorer)
-- [x] Supabase row updated in seed-suzan.sql
+- [x] Supabase row updated in seed-example.sql
 - [x] MEMORY.md + MISSION_CONTROL.md updated
 - [ ] USPTO PatentsView API — run first scrape (target: 50+ patents)
 - [ ] Claude scoring — identify first 3+ products with score ≥ 7

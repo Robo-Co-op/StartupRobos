@@ -119,7 +119,7 @@ function applyChanges(data, changes, dateStr, timeStr) {
     for (const t of changes.completed_tasks) {
       const entry = { date: dateStr, task: t.task, agent: t.agent ?? 'CTO' }
       const idx = resolveBusinessIndex(t.business)
-      if (idx >= 0) {
+      if (idx >= 0 && data.businesses[idx]) {
         data.businesses[idx].completed_tasks.unshift(entry)
       } else {
         // null / unknown → attach to recent_activity as generic
@@ -140,7 +140,7 @@ function applyChanges(data, changes, dateStr, timeStr) {
   if (Array.isArray(changes.experiment_updates)) {
     for (const eu of changes.experiment_updates) {
       const idx = resolveBusinessIndex(eu.business)
-      if (idx < 0) continue
+      if (idx < 0 || !data.businesses[idx]) continue
       const biz = data.businesses[idx]
       const exp = biz.experiments.items.find(e => e.id === eu.experiment_id)
       if (!exp) continue
@@ -172,7 +172,7 @@ function applyChanges(data, changes, dateStr, timeStr) {
   if (Array.isArray(changes.metric_updates)) {
     for (const mu of changes.metric_updates) {
       const idx = resolveBusinessIndex(mu.business)
-      if (idx < 0) continue
+      if (idx < 0 || !data.businesses[idx]) continue
       setNestedValue(data.businesses[idx], mu.field, mu.value)
     }
   }
@@ -181,14 +181,16 @@ function applyChanges(data, changes, dateStr, timeStr) {
   if (typeof changes.budget_delta_usd === 'number' && changes.budget_delta_usd > 0) {
     data.budget.spent_usd = Math.round((data.budget.spent_usd + changes.budget_delta_usd) * 1e6) / 1e6
     data.budget.remaining_usd = Math.round((data.budget.total_usd - data.budget.spent_usd) * 100) / 100
-    data.budget.utilization_pct = Math.round((data.budget.spent_usd / data.budget.total_usd) * 1000) / 10
+    data.budget.utilization_pct = data.budget.total_usd > 0
+      ? Math.round((data.budget.spent_usd / data.budget.total_usd) * 1000) / 10
+      : 0
   }
 
   // ⑤ next_actions
   if (Array.isArray(changes.next_actions)) {
     for (const na of changes.next_actions) {
       const idx = resolveBusinessIndex(na.business)
-      if (idx >= 0) data.businesses[idx].next_action = na.action
+      if (idx >= 0 && data.businesses[idx]) data.businesses[idx].next_action = na.action
     }
   }
 

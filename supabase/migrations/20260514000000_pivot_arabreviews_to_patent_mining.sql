@@ -1,7 +1,7 @@
 -- =============================================================
 -- Migration: Pivot ArabReviews → Patent Mining Spain
 -- Date: 2026-05-14
--- Operator: Suzan Attallah (suzan.attallah@roboco-op.org)
+-- Operator: example operator
 -- CEO Decision: Higher ARPU (48% margin), Spanish language moat
 --
 -- Run this in your Supabase SQL Editor.
